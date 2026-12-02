@@ -20,5 +20,6 @@ Athelan is a Keoric country bordering the Dorrik Sea and [[Terswych]]. It is a t
 ### Culture
 Athelan is a very peaceful country, with a lax culture and happy citizens working the jobs they feel dedicated to the most. They have managed to avoid most conflicts up until this point due to their religious teachings about individuality and self control.
 
+Due to their strenuous past with firearms, live ammunition is forbidden in the country.
 
 
