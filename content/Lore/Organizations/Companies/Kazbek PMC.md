@@ -1,0 +1,1 @@
+Kazbek PMC is one of the several [[Gilront|Gilran]] mercenary companies operating in [[Terswych]].

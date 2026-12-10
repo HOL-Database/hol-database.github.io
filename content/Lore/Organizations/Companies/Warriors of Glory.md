@@ -1,0 +1,1 @@
+Warriors of Glory is one of the several [[Gilront|Gilran]] mercenary companies operating in [[Terswych]].
