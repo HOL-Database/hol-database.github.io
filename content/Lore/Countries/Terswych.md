@@ -12,7 +12,7 @@ Terswych is a Keoric country bordering the Dorrik Sea and [[Gilront]]. It is a m
 
 ### Culture
 
-Terswish towns and cities are built among huge spires of rock jutting up from the ground, which are used as centres of community, with markets, hotels, theatres, and more built around and up them. Terswych is very lush and humid, with a very strong farming culture. It has miles upon miles of terraced farms growing hundreds of different vegetables and grains. However, by law, this produce is only sold within Terswych, which makes it a delicacy to tourists.
+Terswish towns and cities are built among huge spires of rock jutting up from the ground, which are used as centres of community, with markets, hotels, theatres, and more built around and up them. Terswych is a temperate boreal forest, with a very strong farming culture. It has miles upon miles of terraced farms growing hundreds of different vegetables and grains. However, by law, this produce is only sold within Terswych, which makes it a delicacy to tourists.
 
 Terswych also has a strong athletic culture, be it fighting, climbing, or swimming. A feat of strength is always praised in Terswych.
 
