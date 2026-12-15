@@ -1,10 +1,3 @@
----
-tags:
-  - HOL
-  - Sikurg
-  - Newbie
-  - Madari
----
 
 > [!infobox] 
 > # Frostbite
@@ -23,8 +16,8 @@ tags:
 > | ---: | ---- |
 > | Codename | Frostbite |
 > | Primary Class(es) | Mixed Martial Artist, Traceur |
-> | Experience | Newbie |
-> | Squad | N/A |
+> | Experience | Operative |
+> | Squad | [[Squad 3C]] |
 
 ### Description
 Energetic, reckless. She’s probably the best hand-to-hand fighter in H.O.L. for her amount of experience. She used to work as a rooftop courier in Tai Ruig before joining [[Highlands Operations and Logistics|H.O.L.]].
