@@ -12,7 +12,7 @@ tags:
 > | ---: | ---- |
 > | **Population** | ~7,500,000 | 
 > | **Capital** | [[Melumano]] | 
-> | **Common Races** | Mountain and Hill Dwarves, Nephilims, Stout Halflings, Dragonborn, and Chimeric Humans. |
+> | **Common Races** | Mountain and Hill Dwarves, Nephilims, Stout Halflings, and Chimeric Humans. |
 > | **Main Language** | Athaean |
 
 Athelan is a Keoric country bordering the Dorrik Sea and [[Terswych]]. It is a theocracy ruled by the Grand Speakers of the Fervour, following the teachings of [[Melumose]] after her death. It is currently at war against the Emperor [[Eri Ceono]] and Terswych. Years ago was one country with [[Tenevel]].
