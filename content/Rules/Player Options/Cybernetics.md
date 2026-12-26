@@ -23,6 +23,12 @@ This cybernetic enhancement grants the wearer extra mental capacity. Your intell
 These cybernetic eyes grant improved analyzation capabilities of technological devices. Once per day you can cast *identify tech* without expending a spell slot.
 *With Attunement.* You can also cast *identify* and *detect magic* each once per day without expending a spell slot.
 
+**Pfau Array**
+*Cybernetic (neural), rare (attunement optional)*
+A Zeroth Arms brand cybernetic implant in the eyes and base of the skull. It allows the user to temporarily create an array of arcane eyes and heighten the speed of their brain activity allowing for improved performance in a wide range of fields. Some risk of siezures is present, use with caution.
+You have advantage on perception checks relying on sight. This does not affect your passive perception.
+*With Attunement.* At the start of your turn, you may activate the Pfau Array to gain an additional action this turn. This action can be used only to take the Attack (one attack only), Disengage, Dodge, Hide, or Use an Object action. If you use this again before taking a long rest, You become stunned at the end of the current turn until the end of your next turn.
+
 #### Internal Cybernetics
 
 **Arthulaxx's Maw**

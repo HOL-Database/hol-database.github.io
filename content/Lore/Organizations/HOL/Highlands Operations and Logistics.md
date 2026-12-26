@@ -19,26 +19,26 @@ Squads are balanced with members with varying skills, such as a vehicles expert 
 ###### List of Squads
 
 
-| Squad ID               | Members                                                                    |   Status    |   Tier    |
-| ---------------------- | -------------------------------------------------------------------------- | :---------: | :-------: |
-| Squad 1A               | N/A                                                                        |   Retired   |    N/A    |
-| Squad 1B               | [[Celtchar]]                                                               |   Active    | Commander |
-| Squad 1C               | N/A                                                                        |   Retired   |    N/A    |
-| Squad 2A               | N/A                                                                        |   Retired   |    N/A    |
-| Squad 2B               | [[Carbonfiber]], [[Hellion]], [[Xylonel]], [[Yllis]], [[Heatwave]], Lethor |   Active    |   Elite   |
-| Squad 2C               | Sartonan, Zirconia, Polychrome, Grogot, Arcolo                             |   Active    |   Elite   |
-| Squad 3A               | Dissenter, Angelique, Epitaph, Tera, Bang Bang, Broken Parts               |   Active    |   Elite   |
-| Squad 3B               | Ukumenya, Seagull, Gruequix, Demonte, Mariana                              |   Active    |   Elite   |
-| [[Squad 3C]]           | [[Basalt]], [[Boltshot]], [[Follegona]], [[Frostbite]], [[Regalia]]        |  Inactive   | Standard  |
-| Squad 4A               | Epoxy, Gelcemine, Quaoar, Dispersal Protokol, Apparition, Gloam            |   Active    | Standard  |
-| Squad 4B               | [[Supernova]], Blue Hour, Laika, Emberridge, Verge, Gizaba,                |   Active    | Standard  |
-| Squad 4C               | [[Ent]], [[Splint]], Ventrilo, Oshama, Mulligan, Dokuhebi,                 |   Active    | Standard  |
-| Squad 5A               | [[Dotessa]], [[Zephyr]], [[Fulmuig]], Oro, Silica, Dragonfly               |   Active    | Standard  |
-| [[Squad 5B]]           | [[Dawn Starlight]], [[Blue Moon]], [[Waveform]], [[Hammer & Iron]]         |   Active    | Standard  |
-| Squad 5C               | Brace, Grampy, Tober, Virus                                                |   Active    | Standard  |
-| Squad 6A               | (so far to be) [[Acai]], Eventide, Hyperaid                                | Unassembled |  Trainee  |
-| Squad 6B               |                                                                            | Unassembled |  Trainee  |
-| Squad 6C               |                                                                            | Unassembled |  Trainee  |
+| Squad ID     | Members                                                                           |   Status    |   Tier    |
+| ------------ | --------------------------------------------------------------------------------- | :---------: | :-------: |
+| Squad 1A     | N/A                                                                               |   Retired   |    N/A    |
+| Squad 1B     | [[Celtchar]]                                                                      |   Active    | Commander |
+| Squad 1C     | N/A                                                                               |   Retired   |    N/A    |
+| Squad 2A     | N/A                                                                               |   Retired   |    N/A    |
+| Squad 2B     | [[Carbonfiber]], [[Hellion]], [[Xylonel]], [[Yllis]], [[Heatwave]], Lethor        |   Active    |   Elite   |
+| Squad 2C     | Sartonan, Zirconia, Polychrome, Grogot, Arcolo                                    |   Active    |   Elite   |
+| Squad 3A     | Dissenter, Angelique, Epitaph, Tera, Bang Bang, Broken Parts                      |   Active    |   Elite   |
+| Squad 3B     | Ukumenya, Seagull, Gruequix, Demonte, Mariana                                     |   Active    |   Elite   |
+| [[Squad 3C]] | [[Basalt]], [[Boltshot]], [[Follegona]], [[Frostbite]], [[Regalia]]               |  Inactive   | Standard  |
+| Squad 4A     | Epoxy, Gelcemine, Quaoar, Dispersal Protokol, Apparition, Gloam                   |   Active    | Standard  |
+| Squad 4B     | [[Supernova]], Blue Hour, Laika, Emberridge, Verge, Gizaba,                       |   Active    | Standard  |
+| Squad 4C     | [[Ent]], [[Splint]], Ventrilo, Oshama, Mulligan, Dokuhebi,                        |   Active    | Standard  |
+| Squad 5A     | [[Dotessa]], [[Zephyr]], [[Fulmuig]], Oro, Silica, Dragonfly                      |   Active    | Standard  |
+| [[Squad 5B]] | [[Dawn Starlight]], [[Blue Moon]], [[Waveform]], [[Hammer & Iron]], [[Blackbeak]] |   Active    | Standard  |
+| Squad 5C     | Brace, Grampy, Tober, Virus                                                       |   Active    | Standard  |
+| Squad 6A     | (so far to be) [[Acai]], Eventide, Hyperaid                                       | Unassembled |  Trainee  |
+| Squad 6B     |                                                                                   | Unassembled |  Trainee  |
+| Squad 6C     |                                                                                   | Unassembled |  Trainee  |
 ###### Independent Operatives
 [[Daemon]]
 [[Fracture]]
