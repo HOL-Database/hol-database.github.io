@@ -48,13 +48,13 @@ This throat modification made by Zeroth Arms is named after a legendary red drag
 This cybernetic hand has embedded tools in its fingers for sneaking around. With this hand installed, you always have thieves' tools equipped, and you cannot be disarmed of them.
 
 **U.C.M.T. Rimesteel Arms**
-*Wondrous item, rare (attunement optional)*
+*Cybernetics (external, both arms and hands), rare (attunement optional)*
 These cybernetic arms manufactured by U.C.M.T. release a freezing cloud to hinder your foes.
 One time per day, as an action, you can cast *fog cloud* at 2nd level from the arms. A spell cast this way has a duration of 1 minute and does not require concentration. 
 *With attunement.* You can cast *fog cloud* three times per day. Additionally, when you hit a creature in the cloud with the Rimesteel Arms, they take an additional 1d4 cold damage. 
 
 **U.C.M.T. Peregrine G320**
-*Wondrous item, rare (attunement optional by a Duani)*
-These cybernetic legs are frequently employed by elite Duani dive-bomb soldiers in U.C.M.T., converting kinetic energy from falling into the ground around them.
+*Cybernetics (external, both legs and feet), rare (attunement optional by a Duani)*
+These cybernetic legs are frequently employed by elite Duani dive-bomb soldiers in U.C.M.T., converting kinetic energy from falling into the ground around them. These legs can only be installed on a Duani.
 As a bonus action, you can transform the legs into a more humanoid form and back, forgoing your *Talons* feature and increasing your walking speed by 10 feet while in this form. Additionally, while the legs have their talons deployed, your unarmed attacks with the talons use a d6 for damage. 
 *With attunement.* The Peregrine has 12 charges. As a reaction you take when you hit the ground after falling 10 or more feet, you can spend any number of the Peregrine's charges to prevent one damage die of fall damage you would take for each charge spent this way. If you do, you land standing, and each other creature within 15 feet of you must succeed on a DC 15 Dexterity saving throw or take 1d6 force damage for each die of damage you prevented to yourself. The Peregrine regains 2d6 charges daily at dawn.
