@@ -1,4 +1,4 @@
-## ~={cyan}Standard Line=~
+## Standard Line
 
 ### Firearms
 ###### Pistols
@@ -40,6 +40,11 @@ The first weapon made under the [[Silent Blizzard Foundry|Silent Blizard]] name.
 **S.B. 93: Bonesplinter**
 Hammer that deals extra damage to undead
 
+**S.B. 137: Concrusher**
+*Weapon (maul), rare (requires attunement)*
+This huge +1 hammer was created for construction workers that had to deal with rogue magic creating golems in their worksite. It deals double damage against structures.
+Additionally, whenever you score a critical hit with this hammer, you can choose to forego the normal critical hit effect to instead cast *shatter* centred on the location of the critical hit, no action required. If you do, you are immune to the effects of that spell.
+
 **S.B. 238: Swansong**
 *Weapon (shortsword), rare (requires attunement)*
 This ultra-light +1 shortsword has a sharp edge and is extremely shatter resistant. Swansong weighs a quarter the weight of a normal shortsword, and you can choose to replace any instances of piercing damage dealt by it with slashing damage. Additionally, when you become the target of a melee weapon attack, you may use your reaction to give yourself a +2 bonus to AC. If the attack misses you, you may have the attacker make a DC 13 Sleight of Hand check. If they fail, you knock the weapon they attacked with to the ground.
@@ -80,7 +85,7 @@ This grenade creates a blast of gravitic energy. Make a ranged weapon attack at 
 
 A creature that is knocked prone from this blast takes an additional 1d10 force damage if they spend movement to stand up on their next turn.
 
-## ~={cyan}Special Edition Lines=~
+## Special Edition Lines
 Collections of weapons with alternative designs with additional features.
 
 ### Hazard Series 
